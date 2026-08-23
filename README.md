@@ -50,7 +50,7 @@
 <p>7.3 Na právní vztahy mezi Autorem a Uživatelem se vztahují právní předpisy České republiky.</p>
 <p>7.4 Tyto Podmínky nabývají účinnosti dnem 08. 08. 2026.</p>
 
-<p><strong>Použité open-source knihovny</strong></p>
+<p><strong>Použité open-source knihovny:</strong></p>
 
 <p><strong>CommunityToolkit.Maui</strong><br>
 MIT License - https://github.com/CommunityToolkit/Maui</p>
