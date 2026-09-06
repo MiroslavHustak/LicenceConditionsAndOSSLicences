@@ -33,6 +33,7 @@
 <p>4.4 Uživatel bere na vědomí, že teoreticky může dojít k neoprávněné úpravě obsahu dané webové stránky (kodis.cz, dpo.cz nebo mdpo.cz) a daných PDF souborů, např. hackerským zásahem. V takovém případě Autor nenese žádnou odpovědnost za případný protiprávní nebo nevhodný obsah.</p>
 <p>4.5 Autor aplikace není povinen aktivně vyhledávat, kontrolovat ani filtrovat obsah stahovaných PDF souborů.</p>
 <p>4.6 V případě, že Autor obdrží oznámení o protiprávním obsahu konkrétního PDF souboru, může pouze informovat příslušné orgány (Policii ČR) a také Uživatele, ovlivnit jejich obsah nemůže.</p>
+<p>4.7 Uživatel bere na vědomí, že JŘ linky AE s řetězcem začínajícím "AE-en" obsahuje tak příšernou angličtinu, že do doby nápravy bude v Aplikaci stahování tohoto jazykového paskvilu zablokováno.</p>
 
 <p><strong>5. Odpovědnost a dostupnost</strong></p>
 <p>5.1 Aplikace je poskytována „tak, jak je“ („as is“) bez jakýchkoli záruk.</p>
