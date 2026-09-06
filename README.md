@@ -19,6 +19,7 @@
 <p>2.6 Uživatel bere na vědomí, že Aplikace má vypnutou SSL validaci pro mdpo.cz.</p>
 <p>2.7 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není technicky umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
 <p>2.8 Aplikaci může používat pouze 10 Autorem vybraných Uživatelů (každá Aplikace pro Uživatele obsahuje zabudovaný unikátní licence key - jedenáctému a dalšímu Uživateli je zabráněno Aplikaci používat).</p>
+<p>2.9 Tlačítko "Upload balíků JŘ na server" nebude fungovat, pokud nemáte vytvořený příslušný endpoint na serveru (příp. na vašem PC, tj. lokálním serveru).</p>
 
 <p><strong>3. Technické podmínky</strong></p>
 <p>3.1 Aplikace je určena výhradně pro zařízení s operačním systémem Android 11 a vyšším.</p>
