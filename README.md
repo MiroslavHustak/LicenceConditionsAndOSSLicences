@@ -17,7 +17,7 @@
 <p>2.4 Uživatel bere na vědomí, že stahování PDF souborů spotřebovává mobilní data. Veškeré náklady spojené s připojením k internetu a přenosem dat (včetně případných poplatků za datový roaming) nese výhradně Uživatel. Uživatel rovněž bere na vědomí, že varianta stahování Kodis Canopy stahuje odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků při pokusu o zneužití nemusí stáhnout všechny JŘ.</p>
 <p>2.5 Uživatel bere na vědomí, že Aplikace omezuje počet současně stahujících Uživatelů na 7 pro každý server (kodis.cz, dpo.cz a mdpo.cz), aby nedošlo k jejich zatěžování.</p>
 <p>2.6 Uživatel bere na vědomí, že Aplikace má vypnutou SSL validaci pro mdpo.cz.</p>
-<p>2.7 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není technicky umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
+<p>2.7 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není softwarově umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
 <p>2.8 Aplikaci může používat pouze 10 Autorem vybraných Uživatelů na celkem 10 zařízeních (každá Aplikace pro Uživatele obsahuje zabudovaný unikátní licence key - jedenáctému a dalšímu Uživateli je zabráněno Aplikaci používat, každá Aplikace se může instalovat pouze jednou, na dalším zařízení to již umožněno není).</p>
 <p>2.9 Tlačítko "Upload balíků JŘ na server" nebude fungovat (příp. jeho aktivace skončí chybou), pokud nemáte vytvořený příslušný endpoint na serveru (příp. na vašem PC, tj. lokálním serveru).</p>
 
