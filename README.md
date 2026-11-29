@@ -6,7 +6,7 @@
 <p>1.1 Tyto podmínky použití (dále jen „Podmínky“) upravují užívání mobilní aplikace OdisTimetableDownloader (dále jen „Aplikace“).</p>
 <p>1.2 Autorem a provozovatelem Aplikace je fyzická osoba – Miroslav Husťák (dále jen „Autor“).</p>
 <p>1.3 Aplikace je nezávislým softwarovým projektem a není žádným způsobem oficiálně spojena, sponzorována, schválena ani provozována společnostmi KODIS s.r.o., Dopravní podnik Ostrava a.s., Městský dopravní podnik Opava s.r.o. ani žádným jiným dopravcem. Názvy KODIS, ODIS, DPO či MDPO jsou duševním vlastnictvím příslušných vlastníků a v Aplikaci jsou použity výhradně za účelem informování Uživatele o původu stahovaných dat. Žádná loga daných firem nejsou v Aplikaci zobrazena.</p>
-<p>1.4 Aplikace je poskytována vybraným Uživatelům a není distribuována přes Google Play Store. Nikdo jiný není oprávněn tuto Aplikaci používat a musí ji okamžitě odinstalovat.</p>
+<p>1.4 Aplikace je zdarma poskytována vybraným deseti Uživatelům a není distribuována přes Google Play Store. Nikdo jiný není oprávněn tuto Aplikaci používat a musí ji okamžitě odinstalovat.</p>
 <p>1.5 Odkaz na tyto Podmínky se Uživateli zobrazí při prvním spuštění Aplikace. Používáním Aplikace Uživatel vyjadřuje svůj souhlas s těmito Podmínkami v plném rozsahu.</p>
 <p>1.6 Pokud Uživatel s těmito Podmínkami nesouhlasí nebo jim plně neporozuměl, je povinen Aplikaci okamžitě odinstalovat.</p>
 
@@ -44,7 +44,7 @@
 
 <p><strong>6. Duševní vlastnictví</strong></p>
 <p>6.1 Všechna autorská práva a práva duševního vlastnictví k Aplikaci náleží Autorovi.</p>
-<p>6.2 Je zakázáno Aplikaci dekompilovat, upravovat, kopírovat nebo distribuovat za úplatu bez souhlasu Autora.</p>
+<p>6.2 Je zakázáno Aplikaci dekompilovat, upravovat, kopírovat nebo distribuova.</p>
 <p>6.3 Je zakázáno Aplikaci prodávat nebo zahrnovat do komerčních či nekomerčních balíčků.</p>
 
 <p><strong>7. Závěrečná ustanovení</strong></p>
