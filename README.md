@@ -44,7 +44,7 @@
 
 <p><strong>6. Duševní vlastnictví</strong></p>
 <p>6.1 Všechna autorská práva a práva duševního vlastnictví k Aplikaci náleží Autorovi.</p>
-<p>6.2 Je zakázáno Aplikaci dekompilovat, upravovat, kopírovat nebo distribuova.</p>
+<p>6.2 Je zakázáno Aplikaci dekompilovat, upravovat, kopírovat nebo distribuovat bez souhlasu Autora.</p>
 <p>6.3 Je zakázáno Aplikaci prodávat nebo zahrnovat do komerčních či nekomerčních balíčků.</p>
 
 <p><strong>7. Závěrečná ustanovení</strong></p>
