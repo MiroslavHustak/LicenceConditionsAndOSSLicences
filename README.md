@@ -52,7 +52,7 @@
 <p>7.1 Autor si vyhrazuje právo kdykoliv tyto Podmínky změnit. Uživatel je povinen se seznámit s Podmínkami před každou instalaci či aktualizaci Aplikace.</p>
 <p>7.2 Autor si vyhrazuje právo kdykoliv a bez předchozího upozornění omezit, pozastavit nebo zcela ukončit vývoj, distribuci, provoz či podporu Aplikace.</p>
 <p>7.3 Na právní vztahy mezi Autorem a Uživatelem se vztahují právní předpisy České republiky.</p>
-<p>7.4 Tyto Podmínky nabývají účinnosti dnem 08. 08. 2026.</p>
+<p>7.4 Tyto Podmínky nabývají účinnosti dnem 08. 12. 2026.</p>
 
 <p><strong>Použité open-source knihovny:</strong></p>
 
