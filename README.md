@@ -15,7 +15,7 @@
 <p>2.2 Pro užívání Aplikace není vyžadována registrace ani vytvoření účtu.</p>
 <p>2.3 Aplikace vyžaduje připojení k internetu. Pro prohlížení jízdních řádů (JŘ) je vyžadován PDF prohlížeč.</p>
 <p>2.4 Uživatel bere na vědomí, že stahování PDF souborů spotřebovává mobilní data. Veškeré náklady spojené s připojením k internetu a přenosem dat (včetně případných poplatků za datový roaming) nese výhradně Uživatel. 
-<p>2.5 Uživatel bere na vědomí, že varianta stahování Kodis Canopy stahuje odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků (při pokusu o zneužití) nemusí stáhnout všechny JŘ.</p>
+<p>2.5 Uživatel bere na vědomí, že pro grafikon 2026/2027 varianta stahování Kodis Canopy stahuje odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků (při pokusu o zneužití) nemusí stáhnout všechny JŘ. Od grafikonu 2027/2028 už nezabezpečená http používaná není.</p>
 <p>2.6 Uživatel bere na vědomí, že Aplikace omezuje počet současně stahujících Uživatelů na 7 pro každý server (kodis.cz, dpo.cz a mdpo.cz), aby nedošlo k jejich zatěžování.</p>
 <p>2.7 Uživatel bere na vědomí, že Aplikace má vypnutou SSL validaci pro mdpo.cz.</p>
 <p>2.8 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není softwarově umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
