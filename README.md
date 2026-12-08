@@ -25,7 +25,7 @@
 <p><strong>3. Technické podmínky</strong></p>
 <p>3.1 Aplikace je určena výhradně pro zařízení s operačním systémem Android 11 a vyšším.</p>
 <p>3.2 Aplikace nesbírá ani neukládá žádné osobní údaje Uživatele, nepracuje s geolokalizací a nezasílá žádná data třetím stranám kromě technicky nutných HTTP requestů.</p>
-<p>3.3 Aplikace při aktivaci používá tzv. fingerprinting.</p>
+<p>3.3 Aplikace při aktivaci používá kód pro identifikaci a rozpoznávání zařízení (device identification and recognition).</p>
 
 <p><strong>4. Obsah stahovaných souborů a jejich aktuálnost</strong></p>
 <p>4.1 Aplikace stahuje a ukládá do zařízení Uživatele výhradně PDF soubory obsahující veřejně dostupné jízdní řády ODIS, DPO a MDPO.</p>
