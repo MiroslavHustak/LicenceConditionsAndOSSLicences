@@ -15,17 +15,19 @@
 <p>2.2 Pro užívání Aplikace není vyžadována registrace ani vytvoření účtu.</p>
 <p>2.3 Aplikace vyžaduje připojení k internetu. Pro prohlížení jízdních řádů (JŘ) je vyžadován PDF prohlížeč.</p>
 <p>2.4 Uživatel bere na vědomí, že stahování PDF souborů spotřebovává mobilní data. Veškeré náklady spojené s připojením k internetu a přenosem dat (včetně případných poplatků za datový roaming) nese výhradně Uživatel. 
-<p>2.5 Uživatel bere na vědomí, že pro grafikon 2025/2026 varianta stahování Kodis Canopy stahuje odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků (při pokusu o zneužití) nemusí stáhnout všechny JŘ. Počínaje grafikonem 2026/2027 varianta stahování Kodis Canopy stahuje odkazy na JŘ z https.</p>
-<p>2.6 Uživatel bere na vědomí, že Aplikace omezuje počet současně stahujících Uživatelů na 7 pro každý server (kodis.cz, dpo.cz a mdpo.cz), aby nedošlo k jejich zatěžování.</p>
-<p>2.7 Uživatel bere na vědomí, že Aplikace má vypnutou SSL validaci pro mdpo.cz.</p>
-<p>2.8 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není softwarově umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
-<p>2.9 Aplikaci může používat pouze 10 Autorem vybraných Uživatelů na celkem 10 zařízeních (každá Aplikace pro Uživatele obsahuje zabudovaný unikátní licence key - jedenáctému a dalšímu Uživateli je zabráněno Aplikaci používat, každá Aplikace se může instalovat pouze jednou, na dalším zařízení to již umožněno není).</p>
-<p>2.10 Tlačítko "Upload balíků JŘ na server" nebude fungovat (příp. jeho aktivace skončí chybou), pokud nemáte vytvořený příslušný endpoint na serveru (příp. na vašem PC, tj. lokálním serveru).</p>
+<p>2.5 Varianta stahování Kodis Canopy stahuje odkazy na JŘ z https (Android 14 a výše).</p>
+<p>2.6 Uživatel bere na vědomí, že v případě použití Aplikace u zařízení s Androidem 11 až 13 může varianta stahování Kodis Canopy stahovat odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků (při pokusu o zneužití) nemusí stáhnout všechny JŘ.</p>
+<p>2.7 Uživatel bere na vědomí, že Aplikace omezuje počet současně stahujících Uživatelů na 7 pro každý server (kodis.cz, dpo.cz a mdpo.cz), aby nedošlo k jejich zatěžování.</p>
+<p>2.8 Uživatel bere na vědomí, že Aplikace má vypnutou SSL validaci pro mdpo.cz.</p>
+<p>2.9 Aplikaci může používat jen její Autor a okruh Autorem vybraných Uživatelů, její volné šíření není softwarově umožněno, aby nedošlo k zatěžování příslušných serverů.</p>
+<p>2.10 Aplikaci může používat pouze 10 Autorem vybraných Uživatelů na celkem 10 zařízeních (každá Aplikace pro Uživatele obsahuje zabudovaný unikátní licence key - jedenáctému a dalšímu Uživateli je zabráněno Aplikaci používat, každá Aplikace se může instalovat pouze jednou, na dalším zařízení to již umožněno není).</p>
+<p>2.11 Tlačítko "Upload balíků JŘ na server" nebude fungovat (příp. jeho aktivace skončí chybou), pokud nemáte vytvořený příslušný endpoint na serveru (příp. na vašem PC, tj. lokálním serveru).</p>
 
 <p><strong>3. Technické podmínky</strong></p>
-<p>3.1 Aplikace je určena výhradně pro zařízení s operačním systémem Android 11 a vyšším.</p>
-<p>3.2 Aplikace nesbírá ani neukládá žádné osobní údaje Uživatele, nepracuje s geolokalizací a nezasílá žádná data třetím stranám kromě technicky nutných HTTP requestů.</p>
-<p>3.3 Aplikace při aktivaci používá kód pro identifikaci a rozpoznávání zařízení (device identification and recognition).</p>
+<p>3.1 Aplikace je určena pro zařízení s operačním systémem Android 14 a vyšším a používá minimálně .NET 11, CoreCLR a Fabulous 10.0.6 nebo vyšší.</p>
+<p>3.2 Vzhledem k zatím neřešenému problému s .NET11/AndroidCrypto (GitHub, issue #14109, dotnet/android) se nemusí Aplikace aktivovat v zařízeních s operačním systémem Android 11 až 13. Pokud budete potřebovat Aplikaci pro Android 11 až 13 se zaručenou aktivací, požádejte autora Aplikace o speciální instalační soubor s .NET 10.</p>
+<p>3.3 Aplikace nesbírá ani neukládá žádné osobní údaje Uživatele, nepracuje s geolokalizací a nezasílá žádná data třetím stranám kromě technicky nutných HTTP requestů.</p>
+<p>3.4 Aplikace při aktivaci používá kód pro identifikaci a rozpoznávání zařízení (device identification and recognition).</p>
 
 <p><strong>4. Obsah stahovaných souborů a jejich aktuálnost</strong></p>
 <p>4.1 Aplikace stahuje a ukládá do zařízení Uživatele výhradně PDF soubory obsahující veřejně dostupné jízdní řády ODIS, DPO a MDPO.</p>
@@ -52,7 +54,7 @@
 <p>7.1 Autor si vyhrazuje právo kdykoliv tyto Podmínky změnit. Uživatel je povinen se seznámit s Podmínkami před každou instalaci či aktualizaci Aplikace.</p>
 <p>7.2 Autor si vyhrazuje právo kdykoliv a bez předchozího upozornění omezit, pozastavit nebo zcela ukončit vývoj, distribuci, provoz či podporu Aplikace.</p>
 <p>7.3 Na právní vztahy mezi Autorem a Uživatelem se vztahují právní předpisy České republiky.</p>
-<p>7.4 Tyto Podmínky nabývají účinnosti dnem 08. 12. 2026.</p>
+<p>7.4 Tyto Podmínky nabývají účinnosti dnem 11. 12. 2026.</p>
 
 <p><strong>Použité open-source knihovny:</strong></p>
 
