@@ -24,8 +24,8 @@
 <p>2.11 Tlačítko "Upload balíků JŘ na server" nebude fungovat (příp. jeho aktivace skončí chybou), pokud nemáte vytvořený příslušný endpoint na serveru (příp. na vašem PC, tj. lokálním serveru).</p>
 
 <p><strong>3. Technické podmínky</strong></p>
-<p>3.1 Aplikace je určena pro zařízení s operačním systémem Android 14 a vyšším a používá minimálně .NET 11, CoreCLR a Fabulous 10.0.6 nebo vyšší.</p>
-<p>3.2 Vzhledem k zatím neřešenému problému s .NET11/AndroidCrypto (GitHub, issue #14109, dotnet/android) se nemusí Aplikace aktivovat v zařízeních s operačním systémem Android 11 až 13. Pokud budete potřebovat Aplikaci pro Android 11 až 13 se zaručenou aktivací, požádejte autora Aplikace o speciální instalační soubor s .NET 10.</p>
+<p>3.1 Aplikace je určena pro zařízení s operačním systémem Android 14 a vyšším a používá minimálně Fabulous 10.0.6, .NET 11 (CoreCLR) nebo vyšší.</p>
+<p>3.2 Vzhledem k zatím neřešenému problému s .NET 11/AndroidCrypto (GitHub, issue #14109, dotnet/android) se nemusí Aplikace aktivovat v zařízeních s operačním systémem Android 11 až 13. Pokud budete potřebovat Aplikaci pro Android 11 až 13 se zaručenou aktivací, požádejte autora Aplikace o speciální instalační soubor s .NET 10.</p>
 <p>3.3 Aplikace nesbírá ani neukládá žádné osobní údaje Uživatele, nepracuje s geolokalizací a nezasílá žádná data třetím stranám kromě technicky nutných HTTP requestů.</p>
 <p>3.4 Aplikace při aktivaci používá kód pro identifikaci a rozpoznávání zařízení (device identification and recognition).</p>
 
