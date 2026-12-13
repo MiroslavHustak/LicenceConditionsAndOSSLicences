@@ -13,7 +13,7 @@
 <p><strong>2. Užívání Aplikace</strong></p>
 <p>2.1 Aplikace je určena pro fyzické osoby starší 18 let s plnou svéprávností.</p>
 <p>2.2 Pro užívání Aplikace není vyžadována registrace ani vytvoření účtu.</p>
-<p>2.3 Aplikace vyžaduje připojení k internetu. Pro prohlížení jízdních řádů (JŘ) je vyžadován PDF prohlížeč.</p>
+<p>2.3 Aplikace vyžaduje připojení k internetu. Pro prohlížení jízdních řádů (JŘ) je vyžadován PDF prohlížeč. Pro prohlížení nesouladů (diskrepancí) JŘ je doporučován HTML Viewer.</p>
 <p>2.4 Uživatel bere na vědomí, že stahování PDF souborů spotřebovává mobilní data. Veškeré náklady spojené s připojením k internetu a přenosem dat (včetně případných poplatků za datový roaming) nese výhradně Uživatel. 
 <p>2.5 Varianta stahování Kodis Canopy stahuje odkazy na JŘ z https (Android 14 a výše).</p>
 <p>2.6 Uživatel bere na vědomí, že v případě použití Aplikace u zařízení s Androidem 11 až 13 může varianta stahování Kodis Canopy stahovat odkazy na JŘ z nezabezpečené http. Používat tuto volbu na veřejné síti sice můžete - ochranné prvky v Aplikaci zabrání stahování čehokoliv jiného, než jízdních řádů z kodis.cz, nicméně se po aktivaci těchto ochranných prvků (při pokusu o zneužití) nemusí stáhnout všechny JŘ.</p>
